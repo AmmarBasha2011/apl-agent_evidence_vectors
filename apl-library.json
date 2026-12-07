@@ -2,7 +2,7 @@
   "name": "agent_evidence_vectors",
   "package": "agent-evidence-vectors",
   "version": "1.0.0",
-  "title": "مكتبة agent_evidence_vectors — مكتبة agent_evidence_vectors للغة APL للغة APL",
+  "title": "مكتبة agent_evidence_vectors للغة APL",
   "description": "مكتبة agent_evidence_vectors للغة APL. كلمات عربية للغة APL تلف حزمة agent_evidence_vectors.",
   "entry": "agent_evidence_vectors_funcs.py",
   "license": "PSF-2.0",
