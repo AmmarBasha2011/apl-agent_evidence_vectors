@@ -1,0 +1,20 @@
+{
+  "name": "agent_evidence_vectors",
+  "package": "agent-evidence-vectors",
+  "version": "1.0.0",
+  "title": "مكتبة agent_evidence_vectors — مكتبة agent_evidence_vectors للغة APL للغة APL",
+  "description": "مكتبة agent_evidence_vectors للغة APL. كلمات عربية للغة APL تلف حزمة agent_evidence_vectors.",
+  "entry": "agent_evidence_vectors_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent-evidence-vectors"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_evidence_vectors"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_evidence_vectors"
+}
